@@ -1,0 +1,135 @@
+{
+    "dataset_size_before_deduplication": 71417,
+    "duplicate_news_removed": 0,
+    "dataset_size_after_deduplication": 71417,
+    "class_distribution": {
+        "climate": {
+            "class_id": 0,
+            "class_name": "climate",
+            "class_name_ru": "климат",
+            "count": 4655,
+            "percentage": 6.518055925059859,
+            "min_length_chars": 86,
+            "mean_length_chars": 1346.7209452201932,
+            "median_length_chars": 1217,
+            "max_length_chars": 6696
+        },
+        "conflicts": {
+            "class_id": 1,
+            "class_name": "conflicts",
+            "class_name_ru": "конфликты",
+            "count": 7799,
+            "percentage": 10.920369099794167,
+            "min_length_chars": 284,
+            "mean_length_chars": 1084.4340300038466,
+            "median_length_chars": 990,
+            "max_length_chars": 11877
+        },
+        "culture": {
+            "class_id": 2,
+            "class_name": "culture",
+            "class_name_ru": "культура",
+            "count": 5744,
+            "percentage": 8.042902950277945,
+            "min_length_chars": 98,
+            "mean_length_chars": 1090.3215529247911,
+            "median_length_chars": 1017.0,
+            "max_length_chars": 9894
+        },
+        "economy": {
+            "class_id": 3,
+            "class_name": "economy",
+            "class_name_ru": "экономика",
+            "count": 6669,
+            "percentage": 9.338112774269431,
+            "min_length_chars": 73,
+            "mean_length_chars": 1503.4772829509673,
+            "median_length_chars": 1320,
+            "max_length_chars": 18359
+        },
+        "gloss": {
+            "class_id": 4,
+            "class_name": "gloss",
+            "class_name_ru": "глянец",
+            "count": 10018,
+            "percentage": 14.027472450536987,
+            "min_length_chars": 18,
+            "mean_length_chars": 1396.0407266919544,
+            "median_length_chars": 1224.5,
+            "max_length_chars": 35313
+        },
+        "health": {
+            "class_id": 5,
+            "class_name": "health",
+            "class_name_ru": "здоровье",
+            "count": 6213,
+            "percentage": 8.699609336712548,
+            "min_length_chars": 585,
+            "mean_length_chars": 1471.890552068244,
+            "median_length_chars": 1404,
+            "max_length_chars": 6910
+        },
+        "politics": {
+            "class_id": 6,
+            "class_name": "politics",
+            "class_name_ru": "политика",
+            "count": 6936,
+            "percentage": 9.711973339681029,
+            "min_length_chars": 102,
+            "mean_length_chars": 1145.4289215686274,
+            "median_length_chars": 1015.0,
+            "max_length_chars": 26218
+        },
+        "science": {
+            "class_id": 7,
+            "class_name": "science",
+            "class_name_ru": "наука",
+            "count": 6720,
+            "percentage": 9.409524342943557,
+            "min_length_chars": 77,
+            "mean_length_chars": 1356.8785714285714,
+            "median_length_chars": 1325.0,
+            "max_length_chars": 7302
+        },
+        "society": {
+            "class_id": 8,
+            "class_name": "society",
+            "class_name_ru": "общество",
+            "count": 6110,
+            "percentage": 8.55538597252755,
+            "min_length_chars": 108,
+            "mean_length_chars": 1303.1225859247136,
+            "median_length_chars": 1209.0,
+            "max_length_chars": 9219
+        },
+        "sports": {
+            "class_id": 9,
+            "class_name": "sports",
+            "class_name_ru": "спорт",
+            "count": 5985,
+            "percentage": 8.380357617934106,
+            "min_length_chars": 349,
+            "mean_length_chars": 951.8880534670009,
+            "median_length_chars": 911,
+            "max_length_chars": 4605
+        },
+        "travel": {
+            "class_id": 10,
+            "class_name": "travel",
+            "class_name_ru": "путешествия",
+            "count": 4568,
+            "percentage": 6.396236190262822,
+            "min_length_chars": 127,
+            "mean_length_chars": 1249.275394045534,
+            "median_length_chars": 1214.0,
+            "max_length_chars": 6004
+        }
+    },
+    "text_length_all": {
+        "count": 71417,
+        "min_length_chars": 18,
+        "mean_length_chars": 1268.2570536426902,
+        "median_length_chars": 1155,
+        "max_length_chars": 35313
+    }
+}

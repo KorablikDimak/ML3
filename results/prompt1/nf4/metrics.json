@@ -1,0 +1,17 @@
+{
+    "accuracy": 0.2947686116700201,
+    "vram_usage_mb": 2280.0,
+    "average_prefill_time": 0.0013132116698803544,
+    "average_decode_time": 0.2239965750505036,
+    "average_prefill_speed": 397952.2764127257,
+    "average_decode_speed": 16.1641951233411,
+    "precision": 0.38311899667434157,
+    "recall": 0.2859114463225219,
+    "f1": 0.23027891280964363,
+    "precision_recall_f1_average": "macro",
+    "total_texts": 1100,
+    "evaluated_texts": 994,
+    "skipped_texts": 106,
+    "skipped_context_texts": 0,
+    "skipped_invalid_prediction_texts": 106
+}
